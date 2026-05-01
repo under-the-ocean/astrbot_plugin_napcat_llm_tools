@@ -1,0 +1,7 @@
+name: astrbot_plugin_napcat_llm_tools
+display_name: NapCat LLM 单入口工具
+desc: 仅注册一个 napcat_call 工具，通过 action 与 params_json 调用 NapCat/OneBot 接口，并保留权限管理
+author: under-the-ocean
+version: v0.3.0
+repo: https://github.com/under-the-ocean/astrbot_plugin_napcat_llm_tools
+configurable: true

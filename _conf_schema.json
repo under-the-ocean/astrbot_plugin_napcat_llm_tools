@@ -1,0 +1,52 @@
+{
+  "enable_readonly_tools": {
+    "description": "启用只读查询工具。群内非管理员只能查询当前群；群列表、好友列表、私聊指定群等当前群以外信息仅 AstrBot 管理员可用",
+    "type": "bool",
+    "default": true
+  },
+  "enable_low_risk_tools": {
+    "description": "启用低风险操作工具，如戳一戳、标记已读、贴表情",
+    "type": "bool",
+    "default": true
+  },
+  "enable_dangerous_tools": {
+    "description": "启用高风险群管工具，如禁言、踢人、撤回消息。默认关闭",
+    "type": "bool",
+    "default": false
+  },
+  "allowed_user_ids": {
+    "description": "高风险工具自定义白名单QQ号列表（除此外，AstrBot全局管理员也可以使用高风险工具）；为空时仅AstrBot管理员可使用",
+    "type": "list",
+    "default": []
+  },
+  "allowed_group_ids": {
+    "description": "允许使用工具的群号列表；为空表示不限制群聊。注意：非管理员始终只能查询当前群，查询当前群以外的信息仅 AstrBot 管理员可用",
+    "type": "list",
+    "default": []
+  },
+  "history_default_count": {
+    "description": "获取历史消息默认数量",
+    "type": "int",
+    "default": 20
+  },
+  "history_max_count": {
+    "description": "全局硬上限：LLM 每次最多可读取的历史消息数量；用户设置的会话上限不能超过它",
+    "type": "int",
+    "default": 50
+  },
+  "max_ban_duration": {
+    "description": "最大禁言秒数，默认3600秒",
+    "type": "int",
+    "default": 3600
+  },
+  "enable_extended_tools": {
+    "description": "启用扩展 NapCat 接口封装。会注册更多只读、低风险、高风险工具；高风险仍受 enable_dangerous_tools 和管理员/白名单保护",
+    "type": "bool",
+    "default": true
+  },
+  "enable_send_message_tools": {
+    "description": "启用由 LLM 主动发送 send_msg/send_group_msg/send_private_msg 等消息工具。默认关闭，避免模型误发消息",
+    "type": "bool",
+    "default": false
+  }
+}
